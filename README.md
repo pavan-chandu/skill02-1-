@@ -30,3 +30,4 @@ mvn clean compile exec:java
   - IDENTITY -> table: products_identity
   - SEQUENCE -> table: products_sequence
 Use menu option **7** to insert 1 row into each and print generated IDs.
+"# skill02" 
